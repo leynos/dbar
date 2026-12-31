@@ -31,7 +31,8 @@ impl RunMode {
     ///
     /// # Examples
     ///
-    /// ```
+    /// ```ignore
+    /// // `install` is private, so a doctest cannot import it.
     /// # use dbar::install::RunMode;
     /// assert_eq!(RunMode::from_dry_run(true), RunMode::DryRun);
     /// assert_eq!(RunMode::from_dry_run(false), RunMode::Write);
@@ -66,7 +67,8 @@ impl Width {
     ///
     /// # Examples
     ///
-    /// ```
+    /// ```ignore
+    /// // `install` is private, so a doctest cannot import it.
     /// # use dbar::install::Width;
     /// assert_eq!(Width::from_full(true), Width::Full);
     /// assert_eq!(Width::from_full(false), Width::Plain);
