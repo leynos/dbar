@@ -245,10 +245,12 @@ project:
 
     ```sh
     cargo test --all-targets --all-features
+    cargo test --doc --workspace --all-features
     ```
 
     with `RUSTFLAGS` set to any inherited value, then `-D warnings`, then the
-    build standard flags. The Makefile has no separate nextest or doctest stage.
+    build standard flags. The second command is the doctest stage, because
+    `--all-targets` skips doctests. The Makefile has no nextest stage.
   - `make all` runs `check-fmt`, `lint`, `test`, and `test-workflow-contracts`.
     The last runs the CV-005 contract check and `pytest` over
     `tests/workflow_contracts`.
