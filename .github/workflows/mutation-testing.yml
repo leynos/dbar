@@ -23,7 +23,7 @@ jobs:
     permissions:
       contents: read
       id-token: write  # OIDC workflow-source resolution
-    uses: leynos/shared-actions/.github/workflows/mutation-cargo.yml@e4193921e37f79a246609f55f0c8eff17a81c23f
+    uses: leynos/shared-actions/.github/workflows/mutation-cargo.yml@2db760517e882ca44cf8fdaafd9c1eaff528e7f2
     with:
       # These files send signals to process IDs. A mutated ID can signal the
       # run itself and end it, so they are not mutated.
@@ -49,7 +49,7 @@ jobs:
       group: report-failure-mutation-testing
       cancel-in-progress: false
     steps:
-      - uses: leynos/shared-actions/.github/actions/report-scheduled-failure@e4193921e37f79a246609f55f0c8eff17a81c23f
+      - uses: leynos/shared-actions/.github/actions/report-scheduled-failure@2db760517e882ca44cf8fdaafd9c1eaff528e7f2
         with:
           lane: mutation-testing
           needs: ${{ toJSON(needs) }}
